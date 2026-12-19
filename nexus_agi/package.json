@@ -1,0 +1,33 @@
+{
+  "name": "nexus-agi-aria",
+  "version": "3.0.0",
+  "description": "ARIA - Adaptive Reasoning Intelligence Architecture: A quantum-enhanced multi-dimensional AI system",
+  "main": "aria.js",
+  "scripts": {
+    "start": "node aria.js",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "keywords": [
+    "ai",
+    "agi",
+    "quantum",
+    "consciousness",
+    "multiverse",
+    "temporal",
+    "reasoning"
+  ],
+  "author": "Douglas Davis + Nova",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "@openzeppelin/contracts": "^5.0.0",
+    "@web3-onboard/core": "^2.24.1",
+    "@web3-onboard/injected-wallets": "^2.11.3",
+    "dotenv": "^16.3.1",
+    "ethers": "^6.9.0",
+    "hardhat": "^2.19.0"
+  }
+}

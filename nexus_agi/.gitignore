@@ -1,0 +1,118 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv
+.my-env/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Nexus Core data directories
+nexus_core/
+*.pkl
+*.pt
+*.pth
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Temporary files
+*.tmp
+*.log
+.cache/
+
+# Consciousness runtime data
+data/
+logs/
+
+# Old files
+README_OLD.py
+nexus_agi_cleaned.py
+
+# Shopify embed config (contains API keys)
+shopify_embed/config.js
+
+# Environment and secrets (NEVER commit these!)
+.env
+.env.local
+.env.*.local
+
+# Database files (NEVER commit these!)
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Logs directory
+logs/
+*.log
+api_server.pid
+api_server.log
+*.pid
+*.log
+nexus-agi-directory/
+# Hardhat build artifacts
+artifacts/
+cache/
+typechain-types/
+
+# Deployment files (contain potentially sensitive addresses)
+deployment_*.json
+bridge_integration_guide.json
+
+# Dependencies
+node_modules/
+
+# Environment variables (NEVER commit private keys!)
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Coverage
+coverage/
+coverage.json
+
+# Hardhat
+cache/
+artifacts/
+.claude/
